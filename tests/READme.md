@@ -1,5 +1,15 @@
 # Mechanic Workshop API Test
 
+## API Documentation
+
+Swagger UI can be used to explore the API.
+
+**API Base URL:**  
+http://localhost:5000/api
+
+**Swagger UI (API docs):**  
+http://localhost:5000/docs/
+
 ## test_customers.py
 ### What This File Does
 This test file uses Python’s built-in unittest framework to validate the Customers endpoint of a Flask-based API. It ensures the correct behavior of key routes, including customer listing and validation for customer creation.

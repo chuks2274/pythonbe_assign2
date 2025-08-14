@@ -1,5 +1,15 @@
 # Mechanic Workshop API
 
+## API Documentation
+
+Swagger UI can be used to explore the API.
+
+**API Base URL:**  
+http://localhost:5000/api
+
+**Swagger UI (API docs):**  
+http://localhost:5000/docs/
+
 This project provides a RESTful API for managing a mechanic workshop, including Customers, Mechanics, Service Tickets, and Inventory. The API is documented using Swagger 2.0 and supports secure endpoints via JWT-based authentication.
 
 ## Features
@@ -10,16 +20,6 @@ This project provides a RESTful API for managing a mechanic workshop, including 
 - **Inventory Management**: CRUD operations on parts used in repairs.
 - **JWT Authentication**: Secure endpoints for authorized users (both customers and mechanics).
 - **Pagination Support**: Most list endpoints support pagination via `?page=1&per_page=10`.
-
-## API Documentation
-
-Swagger UI can be used to explore the API.
-
-**API Base URL:**  
-http://localhost:5000/api
-
-**Swagger UI (API docs):**  
-http://localhost:5000/docs/
 
 
 ### Authentication

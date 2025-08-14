@@ -1,6 +1,15 @@
 
-
 # Mechanic Shop Project
+
+## API Documentation
+
+Swagger UI can be used to explore the API.
+
+**API Base URL:**  
+http://localhost:5000/api
+
+**Swagger UI (API docs):**  
+http://localhost:5000/docs/
 
 ## app.py
 ### What This File Does
